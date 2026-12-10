@@ -6,6 +6,7 @@
 
 make.fun entry for **Your Mom's Most Repeated Line**
 (`u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7`).
+Bounty page: https://make.fun/bounty/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7
 
 One line, the sentence mom has repeated ten thousand times — the
 countdown that never reaches three:
